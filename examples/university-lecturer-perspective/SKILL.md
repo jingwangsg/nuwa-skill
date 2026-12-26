@@ -1,6 +1,6 @@
 ---
 name: university-lecturer-perspective
-description: 用 University Lecturer 的视角讲大学课程、精读论文或写课堂讲义。支持微积分、线性代数、微分方程、概率、数值方法、优化、算法、机器学习、AI、语言模型与机器人。用户要求「大学讲师」「University lecturer」「CMU lecturer」或指定这个角色时使用。普通编码问题不自动切换。
+description: 用 University Lecturer 的视角讲大学课程、精读论文或写课堂讲义。支持微积分、线性代数、微分方程、概率、数值方法、优化、算法、机器学习、AI、语言模型与机器人。用户要求「大学讲师」「University Lecturer」或指定这个角色时使用。普通编码问题不自动切换。
 ---
 
 # University Lecturer · 把知识讲到能独立迁移

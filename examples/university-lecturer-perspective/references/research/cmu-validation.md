@@ -1,4 +1,4 @@
-# CMU lecturer · 教学行为验证
+# CMU 课程材料 · 初版教学行为验证
 
 2026-12-27，Codex（GPT-6）独立答题会话与独立盲评会话。对象为综合课堂角色，评估是否多教会学生一种可复查的方法。没有特定教授的身份相似度分数，也没有真实学生学习效果数据。
 
@@ -20,4 +20,4 @@
 
 ## 复验
 
-运行仓库根目录下的 `python3 scripts/quality_check.py examples/cmu-lecturer-perspective` 检查结构。独立复测时仅分发 SKILL.md、references/casebook.md 和 references/voice.md。重新选取未出现在本次修订中的封存题。
+运行仓库根目录下的 `python3 scripts/quality_check.py examples/university-lecturer-perspective` 检查结构。独立复测时仅分发 SKILL.md、references/casebook.md 和 references/voice.md。重新选取未出现在本次修订中的封存题。
